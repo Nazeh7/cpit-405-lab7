@@ -1,4 +1,4 @@
-const ACCESS_KEY = "YOUR_UNSPLASH_ACCESS_KEY";
+const ACCESS_KEY = "gTQhkP39U3TPExBSH7K3zzbz0ANsiGgjFGuXQW4D_do";
 const STORAGE_KEY = "cpit405_lab7_unsplash_key";
 const UNSPLASH_SEARCH_URL = "https://api.unsplash.com/search/photos";
 
