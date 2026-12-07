@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPIT-405 Lab 7 - Unsplash API</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <h1 class="brand">Unsplash API</h1>
+            <div class="search-controls">
+                <input
+                    type="text"
+                    id="search-input"
+                    value="Makkah"
+                    placeholder="Search images..."
+                    aria-label="Search images"
+                >
+                <button type="button" id="xhr-btn" class="search-btn">Search using XHR</button>
+                <button type="button" id="fetch-promise-btn" class="search-btn">Search using fetch (promises)</button>
+                <button type="button" id="fetch-async-btn" class="search-btn">Search using fetch (async/await)</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="api-key-banner" class="api-key-banner" hidden>
+            <label for="api-key-input">Unsplash Access Key:</label>
+            <input
+                type="password"
+                id="api-key-input"
+                placeholder="Paste your Unsplash Access Key here"
+            >
+            <button type="button" id="save-key-btn" class="search-btn">Save Key</button>
+        </div>
+
+        <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+        <section id="gallery" class="gallery" aria-label="Search results"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
